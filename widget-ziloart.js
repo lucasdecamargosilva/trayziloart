@@ -723,7 +723,7 @@ window.__plFetchProva = async function (url, fd, repete500) {
         document.head.appendChild(fl);
         if (!window.phosphorIconsLoaded) {
             var ph = document.createElement('script');
-            ph.src = 'https://unpkg.com/@phosphor-icons/web';
+            ph.src = 'https://unpkg.com/@phosphor-icons/web@2.1.2';
             document.head.appendChild(ph);
             window.phosphorIconsLoaded = true;
         }
